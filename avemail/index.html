@@ -1,11 +1,221 @@
 <!DOCTYPE html>
 <html lang="de">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AveMail</title>
-<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.5}</style></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AveMail: E-Mail, Kalender und Kontakte ohne Werbung</title>
+<meta name="description" content="AveMail ist ein privates Programm für E-Mails, Kalender und Kontakte auf Windows und Android, ohne Werbung.">
+<meta name="theme-color" content="#0b6b5d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="AveMail">
+<meta property="og:description" content="E-Mail, Kalender und Kontakte für Windows und Android. Ohne Werbung.">
+<meta property="og:url" content="https://joschiv1977.github.io/avemail/">
+<meta property="og:image" content="https://joschiv1977.github.io/avemail/bilder/vorschau.png">
+<link rel="icon" href="bilder/symbol.png">
+<link rel="apple-touch-icon" href="bilder/symbol.png">
+<link rel="preload" href="schrift/HankenGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
 <body>
-<h1>AveMail</h1>
-<p>AveMail ist ein privates Programm für E-Mails, Kalender und Kontakte auf Windows und Android, ohne Werbung. Der Betreiber und ein kleiner persönlicher Kreis nutzen es, öffentlich angeboten wird es nicht.</p>
-<p>Mit einem Google-Konto zeigt AveMail die eigenen E-Mails aus Gmail, den eigenen Google-Kalender und die eigenen Google-Kontakte an. Man kann darin E-Mails lesen, schreiben, ordnen und löschen und Termine und Kontakte anlegen, ändern und löschen.</p>
-<p><a href="datenschutz.html">Datenschutzerklärung</a></p>
+
+<header class="kopf band">
+  <nav aria-label="Seite">
+    <a class="marke" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5V20H3z M3 10l9 6 9-6"/></svg>AveMail</a>
+    <div class="wege">
+      <a href="#email">E-Mail</a>
+      <a href="#handy">Handy</a>
+      <a href="#kalender">Kalender</a>
+      <a href="#zeitreise">Zeitreise</a>
+      <a href="#alles">Alle Funktionen</a>
+    </div>
+  </nav>
+  <div class="auftakt">
+    <h1>E-Mail, Kalender und Kontakte. Ohne Werbung.</h1>
+    <p>AveMail läuft auf Windows und Android und spricht direkt mit deinem Anbieter. Am PC und am Handy siehst du dasselbe, auch ohne Internet.</p>
+  </div>
+  <div class="buehne">
+    <div class="fenster" style="--x:0%">
+      <img src="bilder/pc-gruen.webp" srcset="bilder/pc-gruen-klein.webp 1100w, bilder/pc-gruen.webp 2000w" sizes="(max-width:640px) 200vw, min(90vw, 1180px)" width="2000" height="1250" alt="AveMail am PC: links die Ordner, daneben der Posteingang, rechts eine geöffnete E-Mail" fetchpriority="high">
+    </div>
+    <div class="handy">
+      <img src="bilder/handy-liste.webp" width="720" height="1599" alt="Derselbe Posteingang in AveMail am Handy">
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band anbieter">
+  <p>Funktioniert mit <strong>IONOS</strong>, <strong>Google</strong>, <strong>Microsoft</strong>, <strong>iCloud</strong> und anderen Anbietern mit IMAP. Die Einstellungen der Server findet AveMail meist selbst.</p>
+</section>
+
+<section class="band" id="email">
+  <div class="text">
+    <h2>Die ganze Unterhaltung, ohne Durcheinander</h2>
+    <p>Unter der geöffneten E-Mail stehen die früheren zum Aufklappen. Der alte Text, der an jeder Antwort hängt, bleibt eingeklappt. Und wer das nicht mag, schaltet es aus.</p>
+  </div>
+  <div class="fenster" style="--x:96%">
+    <img src="bilder/pc-unterhaltung.webp" srcset="bilder/pc-unterhaltung-klein.webp 1100w, bilder/pc-unterhaltung.webp 2000w" sizes="(max-width:640px) 200vw, min(90vw, 1240px)" width="2000" height="1250" loading="lazy" alt="Eine E-Mail, darunter zwei frühere E-Mails derselben Unterhaltung">
+  </div>
+</section>
+
+<section class="band toen" id="handy">
+  <div class="text">
+    <h2>Dasselbe Postfach am Handy</h2>
+    <p>Entwürfe, geplante E-Mails und Regeln gelten auf allen Geräten. Am PC anfangen und am Handy fertig schreiben geht genauso wie umgekehrt.</p>
+  </div>
+  <ul class="handys">
+    <li><div class="handy dunkel"><img src="bilder/handy-dunkel.webp" width="720" height="1599" loading="lazy" alt="Posteingang am Handy in Dunkel"></div>
+      <h3>Hell oder dunkel</h3><p>Oder immer so wie das Handy selbst.</p></li>
+    <li><div class="handy"><img src="bilder/handy-einladung.webp" width="720" height="1599" loading="lazy" alt="Einladung zu einem Termin mit den Knöpfen Zusagen, Vielleicht und Absagen"></div>
+      <h3>Einladungen</h3><p>Zusagen, und der Termin steht im Kalender.</p></li>
+    <li><div class="handy"><img src="bilder/handy-spaeter.webp" width="720" height="1599" loading="lazy" alt="Später senden mit Vorschlägen für heute Abend, morgen früh und Montag früh"></div>
+      <h3>Später senden</h3><p>Jetzt schreiben, morgen früh ankommen.</p></li>
+    <li><div class="handy"><img src="bilder/handy-kalender.webp" width="720" height="1599" loading="lazy" alt="Kalender am Handy mit Monat und den Terminen des Tages"></div>
+      <h3>Kalender</h3><p>Auch andere Apps am Handy kennen die Termine.</p></li>
+    <li><div class="handy dunkel"><img src="bilder/handy-zeitreise.webp" width="720" height="1599" loading="lazy" alt="Zeitreise am Handy: das Postfach, wie es an einem früheren Tag war"></div>
+      <h3>Zeitreise</h3><p>Gelöschtes von unterwegs zurückholen.</p></li>
+  </ul>
+</section>
+
+<section class="band" id="kalender">
+  <div class="text">
+    <h2>Familie, Verein und Feiertage in einem Kalender</h2>
+    <p>Jeder Kalender hat seine eigene Farbe, dazu kommen Serien und Erinnerungen. Andere lädst du direkt im Termin ein und siehst dort, wer zugesagt hat.</p>
+  </div>
+  <div class="fenster" style="--x:47%">
+    <img src="bilder/pc-kalender.webp" srcset="bilder/pc-kalender-klein.webp 1100w, bilder/pc-kalender.webp 2000w" sizes="(max-width:640px) 200vw, min(90vw, 1240px)" width="2000" height="1250" loading="lazy" alt="Kalender in der Wochenansicht mit Terminen aus drei Kalendern">
+  </div>
+</section>
+
+<section class="band zeit" id="zeitreise">
+  <div class="text">
+    <h2>Gelöscht heißt nicht verloren</h2>
+    <p>Mit eingeschalteter Sicherung hebt AveMail jede E-Mail, jeden Termin und jeden Kontakt auf. In der Zeitreise wählst du einen Tag und siehst das Postfach, wie es damals war. Ein Klick holt zurück, was fehlt.</p>
+    <p>Die Sicherung liegt auf dem PC, einer USB-Platte oder im eigenen Netz. Auf Wunsch kommt sie auch zu Google Drive, dann verschlüsselt mit einem Code, den nur du hast.</p>
+  </div>
+  <div class="fenster" style="--x:43%">
+    <img src="bilder/pc-zeitreise.webp" srcset="bilder/pc-zeitreise-klein.webp 1100w, bilder/pc-zeitreise.webp 2000w" sizes="(max-width:640px) 200vw, min(90vw, 1240px)" width="2000" height="1250" loading="lazy" alt="Die Zeitreise mit gelöschten, aber noch gesicherten E-Mails und dem Knopf Zurückholen">
+  </div>
+</section>
+
+<section class="band sicher" id="sicherheit">
+  <div class="handy"><img src="bilder/handy-betrug.webp" width="720" height="1599" loading="lazy" alt="Warnung vor möglichem Betrug über einer E-Mail, deren Absender sich als bekannte Firma ausgibt"></div>
+  <div>
+    <h2>Passt auf, ohne mitzulesen</h2>
+    <dl>
+      <dt>Warnt vor falschen Absendern</dt>
+      <dd>Nennt sich jemand wie eine bekannte Firma, schreibt aber von einer fremden Adresse, steht das groß über der E-Mail.</dd>
+      <dt>Verrät nicht, dass du liest</dt>
+      <dd>Bilder aus dem Netz lädt AveMail erst, wenn du es erlaubst. Vorher erfährt der Absender nichts.</dd>
+      <dt>Kein fremder Dienst dazwischen</dt>
+      <dd>Keine Werbung und keine Auswertung. Was darüber hinausgeht, wie die Sicherung zu Google Drive, schaltest du selbst ein.</dd>
+      <dt>Passwörter bleiben beim System</dt>
+      <dd>Sie liegen im Tresor von Windows oder Android. Bei Google und Microsoft meldest du dich im Browser an, das Passwort sieht AveMail nie.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band farben" id="farben">
+  <div class="text">
+    <h2>Such dir eine Farbe aus</h2>
+    <p>Das Symbol in der Taskleiste und auf dem Startbildschirm zieht mit.</p>
+    <div class="wahl" role="group" aria-label="Farbe von AveMail">
+      <button type="button" data-n="gruen" data-f="#0b6b5d" aria-pressed="true">Grün</button>
+      <button type="button" data-n="blau" data-f="#135cbb" aria-pressed="false">Blau</button>
+      <button type="button" data-n="lila" data-f="#7e2ed9" aria-pressed="false">Lila</button>
+      <button type="button" data-n="beere" data-f="#b2215d" aria-pressed="false">Beere</button>
+      <button type="button" data-n="rosa" data-f="#c21865" data-p="#e8478f" aria-pressed="false">Rosa</button>
+      <button type="button" data-n="orange" data-f="#964a0f" aria-pressed="false">Orange</button>
+      <button type="button" data-n="grau" data-f="#54606d" aria-pressed="false">Grau</button>
+      <button type="button" data-n="dunkel" data-f="#111918" aria-pressed="false">Dunkel</button>
+    </div>
+  </div>
+  <div class="fenster" style="--x:0%">
+    <img id="farbbild" src="bilder/pc-gruen.webp" srcset="bilder/pc-gruen-klein.webp 1100w, bilder/pc-gruen.webp 2000w" sizes="(max-width:640px) 200vw, min(90vw, 1240px)" width="2000" height="1250" loading="lazy" alt="AveMail in der gewählten Farbe">
+  </div>
+</section>
+
+<section class="band" id="alles">
+  <h2>Was AveMail sonst noch kann</h2>
+  <div class="listen">
+    <div><h3>Lesen und finden</h3><ul>
+      <li>Alle E-Mails mit Anhängen auf dem Gerät</li>
+      <li>Suche nach Absender, Zeitraum und Anhang</li>
+      <li>Newsletter direkt abbestellen</li>
+      <li>Mitteilung, sobald etwas ankommt</li>
+      <li>Logos und Fotos der Absender</li>
+      <li>Dateien aus Outlook (.msg) und .eml öffnen</li>
+    </ul></div>
+    <div><h3>Schreiben</h3><ul>
+      <li>Schriften, Farben, Listen, Links und Smileys</li>
+      <li>Bilder in den Text einfügen</li>
+      <li>Rechtschreibprüfung</li>
+      <li>Hinweis, wenn der Anhang vergessen wurde</li>
+      <li>Signatur, auch gestaltet</li>
+      <li>Mehrere Absenderadressen in einem Konto</li>
+      <li>Auf Wunsch Kommas und Grammatik mit Claude prüfen, mit eigenem Zugang</li>
+    </ul></div>
+    <div><h3>Ordnen</h3><ul>
+      <li>Regeln sortieren neue E-Mails von selbst</li>
+      <li>Absender blockieren</li>
+      <li>Eigene Ordner anlegen und umbenennen</li>
+      <li>Mehrere auf einmal verschieben oder löschen</li>
+      <li>Abwesenheitsnotiz bei Google und Microsoft</li>
+      <li>Mehrere Konten, jedes für sich</li>
+    </ul></div>
+    <div><h3>Kalender und Kontakte</h3><ul>
+      <li>Fremde Kalender abonnieren</li>
+      <li>Termine aus E-Mails übernehmen</li>
+      <li>Vorschläge beim Eintippen von Empfängern</li>
+      <li>Fotos, Geburtstage und mehrere Nummern</li>
+      <li>Kalender- und Kontaktdateien einlesen</li>
+    </ul></div>
+    <div><h3>Nur am PC</h3><ul>
+      <li>E-Mails in eigenen Fenstern</li>
+      <li>Ziehen mit der Maus, auch auf den Desktop</li>
+      <li>Drucken mit Vorschau</li>
+      <li>Tastenkürzel</li>
+      <li>Verschlüsselte E-Mails mit S/MIME lesen</li>
+    </ul></div>
+    <div><h3>Nur am Handy</h3><ul>
+      <li>Wischen nach links und rechts, frei wählbar</li>
+      <li>Teilen aus anderen Apps</li>
+      <li>Kontakte und Termine für Telefon und andere Apps</li>
+    </ul></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div>
+    <h2>Ein privates Projekt</h2>
+    <p>AveMail ist ein privates Programm für E-Mails, Kalender und Kontakte auf Windows und Android, ohne Werbung. Der Betreiber und ein kleiner persönlicher Kreis nutzen es, öffentlich angeboten wird es nicht.</p>
+    <p>Mit einem Google-Konto zeigt AveMail die eigenen E-Mails aus Gmail, den eigenen Google-Kalender und die eigenen Google-Kontakte an. Man kann darin E-Mails lesen, schreiben, ordnen und löschen und Termine und Kontakte anlegen, ändern und löschen.</p>
+  </div>
+  <p class="klein"><a href="datenschutz.html">Datenschutzerklärung</a><span>Alle Namen und E-Mails auf den Bildern sind erfunden.</span></p>
+</footer>
+
+<script>
+{
+  const bild = document.getElementById('farbbild'), feld = document.querySelector('.farben');
+  const knoepfe = [...document.querySelectorAll('.wahl button')];
+  let dran = 'gruen';
+  for (const k of knoepfe) {
+    k.style.setProperty('--punkt', k.dataset.p || k.dataset.f);
+    k.addEventListener('click', async () => {
+      const n = dran = k.dataset.n;
+      for (const a of knoepfe) a.setAttribute('aria-pressed', a === k);
+      const neu = new Image();
+      neu.sizes = bild.sizes;
+      neu.srcset = `bilder/pc-${n}-klein.webp 1100w, bilder/pc-${n}.webp 2000w`;
+      try { await neu.decode(); } catch {}
+      if (dran !== n) return;
+      bild.srcset = neu.srcset;
+      feld.style.setProperty('--feld', k.dataset.f);
+    });
+  }
+}
+</script>
 </body>
 </html>
