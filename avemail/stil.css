@@ -53,6 +53,14 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-h
 .handy::after{content:"";position:absolute;left:50%;bottom:2.3%;width:30%;height:3px;border-radius:3px;background:#14201e;opacity:.75;translate:-50% 0}
 .handy.dunkel::after{background:#e9f1ef}
 
+/* iPhone, iPad und Mac nebeneinander, unten bündig */
+.apfel{display:grid;grid-template-columns:61fr 24fr 12.4fr;gap:clamp(14px,2.2vw,30px);align-items:end}
+.insel::before,.tafel::before,.tafel::after{content:none}
+.tafel{border-radius:22px;padding:9px}
+.tafel img{border-radius:14px}
+.apfel .insel{border-radius:26px;padding:5px}
+.apfel .insel img{border-radius:22px}
+
 .anbieter{padding-block:clamp(64px,7vw,96px) 0}
 .anbieter p{font-size:clamp(20px,2.2vw,28px);line-height:1.4;color:var(--leise);text-wrap:pretty}
 .anbieter strong{color:var(--ink);font-weight:700}
@@ -121,6 +129,8 @@ footer a{color:#fff}
   .buehne{padding-right:0}
   .buehne .fenster{aspect-ratio:1;margin-right:12%}
   .buehne .handy{width:46%;bottom:-36px}
+  .apfel{grid-template-columns:61fr 30fr;gap:24px 20px}
+  .apfel .fenster{grid-column:1/-1}
   .sicher>.handy{width:min(68%,260px);margin:0 auto 44px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.farben{transition:none}}
